@@ -56,15 +56,15 @@ To try your own message, save a copy of **SimpleTx** and replace only the text i
 
 The header pins below are wired to the radio. **Leave them free when adding sensors.** The table follows the photo from left to right, with USB-C on the left.
 
-| Row | Nano pin | SX1262 signal | Function |
-| --- | --- | --- | --- |
-| Upper | D12 | MISO | Data from the radio |
-| Upper | D11 | MOSI | Data to the radio |
-| Upper | D7 | NSS | Chip select |
-| Upper | D5 | DIO1 | Radio interrupt |
-| Upper | D3 | BUSY | Radio busy status |
-| Lower | D13 | SCK | SPI clock |
-| Lower | A0 | NRESET | Radio reset |
+| Nano pin | SX1262 signal | Function |
+| --- | --- | --- |
+| D12 | MISO | Data from the radio |
+| D11 | MOSI | Data to the radio |
+| D7 | NSS | Chip select |
+| D5 | DIO1 | Radio interrupt |
+| D3 | BUSY | Radio busy status |
+| D13 | SCK | SPI clock |
+| A0 | NRESET | Radio reset |
 
 **Where can I connect a sensor?**
 
